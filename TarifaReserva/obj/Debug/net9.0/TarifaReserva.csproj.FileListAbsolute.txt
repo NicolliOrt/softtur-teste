@@ -1,0 +1,11 @@
+C:\Users\Tiago-GTI\TarifaReserva\bin\Debug\net9.0\TarifaReserva.deps.json
+C:\Users\Tiago-GTI\TarifaReserva\bin\Debug\net9.0\TarifaReserva.dll
+C:\Users\Tiago-GTI\TarifaReserva\bin\Debug\net9.0\TarifaReserva.pdb
+C:\Users\Tiago-GTI\TarifaReserva\obj\Debug\net9.0\TarifaReserva.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tiago-GTI\TarifaReserva\obj\Debug\net9.0\TarifaReserva.AssemblyInfoInputs.cache
+C:\Users\Tiago-GTI\TarifaReserva\obj\Debug\net9.0\TarifaReserva.AssemblyInfo.cs
+C:\Users\Tiago-GTI\TarifaReserva\obj\Debug\net9.0\TarifaReserva.csproj.CoreCompileInputs.cache
+C:\Users\Tiago-GTI\TarifaReserva\obj\Debug\net9.0\TarifaReserva.dll
+C:\Users\Tiago-GTI\TarifaReserva\obj\Debug\net9.0\refint\TarifaReserva.dll
+C:\Users\Tiago-GTI\TarifaReserva\obj\Debug\net9.0\TarifaReserva.pdb
+C:\Users\Tiago-GTI\TarifaReserva\obj\Debug\net9.0\ref\TarifaReserva.dll
